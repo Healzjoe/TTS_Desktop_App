@@ -1,0 +1,6 @@
+pymupdf==2.2
+pytesseract==0.3.13
+Pillow==13.0.0
+google-genai==3.9.0
+pygame==2.6.1
+python-dotenv==1.2.4
