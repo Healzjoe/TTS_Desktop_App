@@ -2,7 +2,7 @@
 
 A Python desktop app that reads a PDF aloud. It extracts the text from each page, converts it to speech with Google's Gemini Text-to-Speech API, and plays it back, so a PDF becomes a free audiobook.
 
-![App screenshot](demo.jpg)
+![App screenshot](screenshot_Text_To_Speech.png_)
 
 [Watch the demo](https://youtu.be/0zyBB0B6dck)
 
