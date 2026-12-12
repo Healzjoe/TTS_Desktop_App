@@ -112,7 +112,7 @@ python main.py
 
 Add a link to your screen-recording demo here:
 
-`Watch the demo https://youtu.be/0zyBB0B6dck`
+[Watch the demo](https://youtu.be/0zyBB0B6dck)
 
 ## What I Learned
 
