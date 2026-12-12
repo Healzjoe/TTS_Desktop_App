@@ -1,5 +1,6 @@
 # PDF Text-to-Speech Reader
-![Text_To_Speech Demo.JPG](../../Text_To_Speech%20Demo.JPG)
+![Uploading Text_To_Speech Demo.JPG…]()
+
 A Python desktop application that extracts text from PDF documents and
 converts it into speech using Google's Gemini Text-to-Speech API.
 
